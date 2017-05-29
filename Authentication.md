@@ -11,7 +11,7 @@ Servers are registering themselves to the gateway, which acknowledge them in ord
 For Cluster server (fight and games node), they register themselves to their broker, and the broker register to the Gateway.
 So if a node of a cluster is down, at the reboot, it re-connect to the broker (so it is transparent to the Gateway).
 
-**Note : However the protocol is for a broker (with the gateway) and the same for a node (with the broker)**
+**Note : However the protocol is the same for a broker (with the gateway) and for a node (with the broker)**
  
 ***
 
