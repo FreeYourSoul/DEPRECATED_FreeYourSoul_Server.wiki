@@ -17,7 +17,7 @@ Babble server is unified with the gateway one (no separation, maybe I should do 
 ***
 * **Game channel :** those message are messages used by the player to move on the world map and interact in the WorldMode of the game. The message is simply forwarded to the GameBroker (which will forward the message to the server in which the player actually is)
 
-[Protocol Communication is described here](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Game)
+[Protocol Communication is described here](https://github.com/FreeYourSoul/FreeYourSoul_Server_GameCluster/wiki/RFC-Game)
 ***
 * **Fight channel :** those message are used by the player to 
 
