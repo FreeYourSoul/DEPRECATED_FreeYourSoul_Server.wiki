@@ -39,6 +39,8 @@ Gateway <-- GameClusterBroker: acknowledge with data
 Gateway -> Gateway: Save user in connection  
 Gamer <-- Gateway: Gamers data  
 @enduml  
+  
+At Authentication, the DataServer generate a token that will be used for the communication.
 
 ### Server authentication
 
