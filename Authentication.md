@@ -55,15 +55,15 @@ Servers send information to the gateway, in a specific channel (called the forwa
 OPCODE(short : 2 bytes)  
 TOKEN(string : 6 bytes)
 [Depend on the OPCODE] :
-* in case of String, a 4 bytes integer (int) predate the string to determine the number of character
+in case of String, a 4 bytes integer (int) predate the string to determine the number of character
 
 ### Handshake (Exception of the General case Message Format)
 Initialization of the connection  
-** OP Code: ** 0000 0001  
-** SIZE_STR: ** user size string  
-** USER_STR: ** user string  
-** SIZE_STR: ** encoded pwd size string  
-** PWD_STR: **  encoded pwd string  
+* **OP Code:**  0000 0001 (1)
+* **SIZE_STR:** user size string  
+* **USER_STR:** user string  
+* **SIZE_STR:** encoded pwd size string  
+* **PWD_STR:**  encoded pwd string  
 
 
 
