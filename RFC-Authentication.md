@@ -1,6 +1,6 @@
 # Authentication Documentation
 
-##Introduction
+## Introduction
 The Authentication channel of the Gateway is used by two sort of client,
 * **Gamers :** client that play the game and interact with the server in order to try to have fun
 ***
