@@ -46,3 +46,24 @@ At Authentication, the DataServer generate a token that will be used for the com
 
 Different Servers (game server, fight server..) are connected to the Gateway, the gateway forwards gamer's messages to them afterwards.  
 Servers send information to the gateway, in a specific channel (called the forward channel) to inform player.
+
+***
+## RFC
+
+** General case Message Format :  **
+  
+OPCODE(short : 2 bytes)  
+TOKEN(string : 6 bytes)
+[Depend on the OPCODE] :
+* in case of String, a 4 bytes integer (int) predate the string to determine the number of character
+
+### Handshake (Exception of the General case Message Format)
+Initialization of the connection  
+** OP Code: ** 0000 0001  
+** SIZE_STR: ** user size string  
+** USER_STR: ** user string  
+** SIZE_STR: ** encoded pwd size string  
+** PWD_STR: **  encoded pwd string  
+
+
+
