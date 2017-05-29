@@ -39,3 +39,5 @@ Gateway <-- GameClusterBroker: acknowledge with data
 Gateway -> Gateway: Save user in connection  
 Gamer <-- Gateway: Gamers data  
 @enduml  
+
+### Server authentication
