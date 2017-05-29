@@ -10,7 +10,7 @@ each of those channels are managed by there own lock-free queue (see FySMQ) and 
 [Protocol Communication is described here](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Game)
 * **Babble channel :** messaging channel, can be used by the connected player to communicate with other player across the server(s). A specific protocol including communication channel is used for this channel. 
 Babble server is unified with the gateway one (no separation, maybe I should do it.. dunno)
-
+***
 [Protocol Communication is described here](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Game)
 * **Game channel :** those message are messages used by the player to move on the world map and interact in the WorldMode of the game. The message is simply forwarded to the GameBroker (which will forward the message to the server in which the player actually is)
 [Protocol Communication is described here](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Game)
