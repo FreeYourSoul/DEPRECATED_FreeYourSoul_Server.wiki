@@ -21,21 +21,21 @@ So if a node of a cluster is down, at the reboot, it re-connect to the broker (s
 
 ![](https://www.planttext.com/plantuml/img/XP9DRiCW48Ntd68EK5_0gfk_IbNMES44Znfa0nOpnCtj2oPExQPITy1xm_jcOCk2GQBj5Mhn0JxGKb3anCWjROH6lAaM1S_81EzfSQ9mNLei7Vh8Gc4VV9S4ZE9TjEUqR1hO8niDkoZPhr6CTz0qQeg1wcsEg6777QJIomj4Jj8mjkgkhMmdl59n60T3GZVOW_REaSvtBsj-O6iuSYcYByC2cxpdIO8umEQEyrfL2nxTEJ_sr7xQX9vRoIOuFAB-RcEX9y2IiMxarxpgcHvqRtBIR2uqJsvyS16CHYwG7-V_KQr6zDJiTCJbgYsvDls7Rm00)
 
-@startuml 
-actor Gamer 
-entity Gateway 
-database DataServer 
-entity GameClusterBroker
-autonumber
-== Basic Autentication ==
-Gamer -> Gateway: Ask auth, user pwd
-Gateway -> Gateway: Save user in partial connection
-Gateway -> DataServer: Is user exist ? Is server up ?
-Gamer <-- Gateway: Acknowledgment
-== Game Connection ==
-Gamer -> Gateway: Connection in server
-Gateway -> GameClusterBroker: connect client
-Gateway <-- GameClusterBroker: acknowledge with data
-Gateway -> Gateway: Save user in connection
-Gamer <-- Gateway: Gamers data
-@enduml
+@startuml  
+actor Gamer   
+entity Gateway   
+database DataServer   
+entity GameClusterBroker  
+autonumber  
+== Basic Autentication ==  
+Gamer -> Gateway: Ask auth, user pwd  
+Gateway -> Gateway: Save user in partial connection  
+Gateway -> DataServer: Is user exist ? Is server up ?  
+Gamer <-- Gateway: Acknowledgment  
+== Game Connection ==  
+Gamer -> Gateway: Connection in server  
+Gateway -> GameClusterBroker: connect client  
+Gateway <-- GameClusterBroker: acknowledge with data  
+Gateway -> Gateway: Save user in connection  
+Gamer <-- Gateway: Gamers data  
+@enduml  
