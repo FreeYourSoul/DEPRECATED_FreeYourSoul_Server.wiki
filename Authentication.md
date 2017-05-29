@@ -42,7 +42,5 @@ Gamer <-- Gateway: Gamers data
 
 ### Server authentication
 
-### Server authentication
-
 Different Servers (game server, fight server..) are connected to the Gateway, the gateway forwards gamer's messages to them afterwards.  
 Servers send information to the gateway, in a specific channel (called the forward channel) to inform player.
