@@ -59,7 +59,7 @@ Servers send information to the gateway, in a specific channel (called the forwa
 ***
 ## RFC
 
-** General case Message Format :  **
+**General case Message Format :  **
   
 OPCODE(short : 2 bytes)  
 TOKEN(string : 6 bytes)
