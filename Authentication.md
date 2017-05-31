@@ -19,7 +19,7 @@ So if a node of a cluster is down, at the reboot, it re-connect to the broker (s
 
 ### Gamer authentication
 
-![](https://www.planttext.com/plantuml/img/XP9DRiCW48Ntd68EK5_0gfk_IbNMES44Znfa0nOpnCtj2oPExQPITy1xm_jcOCk2GQBj5Mhn0JxGKb3anCWjROH6lAaM1S_81EzfSQ9mNLei7Vh8Gc4VV9S4ZE9TjEUqR1hO8niDkoZPhr6CTz0qQeg1wcsEg6777QJIomj4Jj8mjkgkhMmdl59n60T3GZVOW_REaSvtBsj-O6iuSYcYByC2cxpdIO8umEQEyrfL2nxTEJ_sr7xQX9vRoIOuFAB-RcEX9y2IiMxarxpgcHvqRtBIR2uqJsvyS16CHYwG7-V_KQr6zDJiTCJbgYsvDls7Rm00)
+![](https://www.planttext.com/plantuml/img/XP9BReGm38RtdC87A1T0fVEgLCrwfEuzYTM9204b3dHktmGAX2cZhl9mVjlVx-mTesLVwmm5DnO-i2QRaM75zt1Wwl6UIMIyeYDu3viBsIvzKjD9UyTaZxQfGW0zDyRNrx0jIpYYKm8EdkDxWQmQ0sMP3MKWVvjA571m5GJfxGMy2w6sbx4ZrONutCVlkj9TiADHeWoqWKMX1j4OGo8MIpLBzmMStIYYR-KOTl7iXX3u5dPBwOHuolIQvwjKdwYL7CWoITl221jb2wseJDDhabzrC2RLJQp1kwY3quooxLiI3mQC3Fyuzp2nOh8BX5QncqJzEDpKWur4E6CHz8fl47_EckvPngSpNStoZv73bTkeCtBloSZmkNy0)
 
 @startuml  
 actor Gamer  
@@ -29,17 +29,26 @@ entity GameClusterBroker
 autonumber  
 == Basic Autentication ==  
 Gamer -> Gateway: Ask auth, user pwd  
+activate Gateway  
 Gateway -> Gateway: Save user in partial connection  
-Gateway -> DataServer: Is user exist ? Is server up ?  
+Gateway -> DataServer : Is user exist ? Is server up ?  
+activate DataServer  
+Gateway <-- DataServer: Validation  
+deactivate DataServer  
 Gamer <-- Gateway: Acknowledgment  
+deactivate Gateway  
 == Game Connection ==  
 Gamer -> Gateway: Connection in server  
+activate Gateway  
 Gateway -> GameClusterBroker: connect client  
+activate GameClusterBroker  
 Gateway <-- GameClusterBroker: acknowledge with data  
+deactivate GameClusterBroker  
 Gateway -> Gateway: Save user in connection  
 Gamer <-- Gateway: Gamers data  
+deactivate Gateway  
 @enduml  
-  
+
 At Authentication, the DataServer generate a token that will be used for the communication.
 
 ### Server authentication
