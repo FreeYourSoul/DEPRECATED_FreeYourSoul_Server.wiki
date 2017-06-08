@@ -24,3 +24,7 @@ OPCODE > 1000 & < 2000 : Gateway Server to Cluster
 00000011 11101001 : 1001 : [Acknowledge move](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
 00000000 00000010 : 0002 : [Ask Player infos](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
 00000011 11101001 : 1002 : [Get Player infos](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
+
+---
+
+**Babble (Chat) Interractions**  
