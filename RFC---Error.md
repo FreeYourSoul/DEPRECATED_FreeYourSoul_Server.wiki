@@ -17,7 +17,7 @@ op code
 This error is returned in case the action (opcode of request) send by the client (server client or player client) doesn't exist.  
 
 
-### Command Not Found (error opcode 4001)  
+### Unauthorized action (error opcode 4001)  
 
 op code
 **00001111 10100001 : 4001 : Unauthorized action**  
