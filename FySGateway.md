@@ -24,3 +24,10 @@ Babble server is unified with the gateway one (no separation, maybe I should do 
 
 [described here](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC-Fight)
 ***
+
+## UML FreeYourSoul environement  
+
+This uml has for purpose to make people understand how the FreeYourSoul servers works together.  
+More detail on each servers (umls) are available on the specific documentation of those modules.  
+
+![umlglobal](https://github.com/FreeYourSoul/GameMeeting/blob/master/globalfysuml.png?raw=true)
