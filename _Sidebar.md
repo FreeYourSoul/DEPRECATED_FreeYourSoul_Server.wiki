@@ -1,3 +1,4 @@
+0. [Installation](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/FySGateway)
 1. [FySGateway](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/FySGateway)
 2. [Authentication](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication)  
 a. [UML explicatif](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#gamer-authentication)  
