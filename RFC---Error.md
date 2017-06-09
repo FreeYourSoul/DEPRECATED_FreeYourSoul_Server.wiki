@@ -16,6 +16,7 @@ op code
 
 This error is returned in case the action (opcode of request) send by the client (server client or player client) doesn't exist.  
 
+--- 
 
 ### Unauthorized action (error opcode 4001)  
 
@@ -24,6 +25,19 @@ op code
 
 This error is returned when an existing action is requested by a not authentified client (creates a warning to authenticate potention threat, cheating/hacking purpose)  
 
-### 
+---
+
+### Action refused (error opcode 4003)
+
+op code
+**00001111 10100011 : 4003 : Action refused**  
+
+This error is returned when a client tries a not authorized action  
+
+example :  
+* Player client tries to send [opcode 2001](Game server unavailable](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#command-not-found-error-) used to notify the gateway of a new game server cluster (player obvious cannot do this kind of action)  
+* Player client tries to send a fighting action while not beeing in combat   
+* Server client tries to move a character (huh ?)  
 
 
+---
