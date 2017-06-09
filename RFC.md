@@ -21,7 +21,7 @@ OPCODE > 1000 & < 2000 : Gateway Server to Cluster
   
 00000001 00101101 : 0301 : [Handshake](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
 00000101 00010101 : 1301 : [Acknowledgement](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)    
-00000001 00101110 : 0302 : [Connection game server]  (https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)      
+00000001 00101110 : 0302 : [Connection game server](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)      
 00000101 00010110 : 1302 : [Return Game data](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
 
 ---
@@ -41,7 +41,7 @@ OPCODE > 1000 & < 2000 : Gateway Server to Cluster
 **Server Error OpCodes**  
 00001111 10100100 : 4004 : [Command not found](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#command-not-found-error-opcode--4004)  
 00001111 10100001 : 4001 : [Unauthorized action](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#command-not-found-error-opcode-4001)  
-00001111 10100011 : 4003 : [Action refused](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#unauthorized-action-error-opcode-4001)  
+00001111 10100011 : 4003 : [Action refused](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#action-refused-error-opcode-4003)  
 00001111 10101010 : 4010 : [Game server unavailable](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#command-not-found-error-)  
 00001111 10101011 : 4011 : [Fight server unavailable](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#command-not-found-error-)  
 00001111 10110101 : 4021 : [Babble channel unknown](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#command-not-found-error-)  
