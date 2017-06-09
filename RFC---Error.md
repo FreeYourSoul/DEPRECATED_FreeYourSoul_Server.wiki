@@ -57,5 +57,22 @@ op code
 
 Same than [previous](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#game-server-unavailable-error-opcode-4010) opcode, triggered when client tries to communicate with a down fight server.  
 
+---
 
+### Babble channel unknown (error opcode 4021)  
 
+op code  
+**00001111 10110101 : 4021 : Babble channel unknown**  
+
+Player client is trying to communicate through a non existing babble channel
+
+---
+
+### Babble channel : auth failed (error opcode 4022)
+
+op code  
+**00001111 10110010 : 4022 : Babble channel : private auth failed**  
+
+Player isn't authorized to communicate through this channel  
+
+---
