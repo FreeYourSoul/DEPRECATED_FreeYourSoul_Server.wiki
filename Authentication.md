@@ -57,7 +57,7 @@ Different Servers (game server, fight server..) are connected to the Gateway, th
 Servers send information to the gateway, in a specific channel (called the forward channel) to inform player.
 
 ***
-## RFC
+## RFC : FySP
 
 **General case Message Format :**
   
