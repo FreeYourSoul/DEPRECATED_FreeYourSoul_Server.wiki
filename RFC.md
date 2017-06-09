@@ -2,6 +2,12 @@
 
 ## op code (bin)  : int value : meaning 
 
+The Op Code is on 2 bytes :  
+Example of display of opcode  
+**opcode bits** : opcode int : action  
+**00000000 00000000** : 0000 : label  
+
+
 OPCODE < 1000 : Client to Gateway Server  
 OPCODE > 1000 : Gateway Server to client  
 
