@@ -39,5 +39,15 @@ example :
 * Player client tries to send a fighting action while not beeing in combat   
 * Server client tries to move a character (huh ?)  
 
-
 ---
+
+### Game server unavailable (error opcode 4010)
+
+op code  
+**00001111 10101010 : 4010 : Game server unavailable**  
+
+This error is returned when a client tries to communicate with a game server that is down (see game server wiki to understand the behaviors in this case)  
+
+--- 
+
+
