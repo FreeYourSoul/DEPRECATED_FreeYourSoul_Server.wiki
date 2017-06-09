@@ -27,6 +27,7 @@ OPCODE > 1000 & < 2000 : Gateway Server to Cluster
 ---
 
 **World Interactions**  
+  
 00000000 00000001 : 0001 : [Move](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
 00000001 00101101 : 1001 : [Acknowledge move](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
 00000000 00001011 : 0011 : [Ask Player infos](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
@@ -39,6 +40,7 @@ OPCODE > 1000 & < 2000 : Gateway Server to Cluster
 --- 
 
 **Server Error OpCodes**  
+  
 00001111 10100100 : 4004 : [Command not found](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#command-not-found-error-opcode--4004)  
 00001111 10100001 : 4001 : [Unauthorized action](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#command-not-found-error-opcode-4001)  
 00001111 10100011 : 4003 : [Action refused](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#action-refused-error-opcode-4003)  
