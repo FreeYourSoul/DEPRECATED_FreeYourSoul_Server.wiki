@@ -48,6 +48,14 @@ op code
 
 This error is returned when a client tries to communicate with a game server that is down (see game server wiki to understand the behaviors in this case)  
 
---- 
+---  
+
+### Fight server unavailable (error opcode 4011)
+
+op code  
+**00001111 10101011 : 4011 : Fight server unavailable**  
+
+Same than [previous](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#game-server-unavailable-error-opcode-4010) opcode, triggered when client tries to communicate with a down fight server.  
+
 
 
