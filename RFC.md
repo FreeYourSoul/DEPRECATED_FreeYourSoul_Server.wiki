@@ -46,5 +46,5 @@ OPCODE > 1000 & < 2000 : Gateway Server to Cluster
 00001111 10100011 : 4003 : [Action refused](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#action-refused-error-opcode-4003)  
 00001111 10101010 : 4010 : [Game server unavailable](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#game-server-unavailable-error-opcode-4010)  
 00001111 10101011 : 4011 : [Fight server unavailable](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#fight-server-unavailable-error-opcode-4011)  
-00001111 10110101 : 4021 : [Babble channel unknown](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#command-not-found-error-)  
-00001111 10110010 : 4022 : [Babble channel : private auth failed](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#command-not-found-error-)  
+00001111 10110101 : 4021 : [Babble channel unknown](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#babble-channel-unknown-error-opcode-4021)  
+00001111 10110010 : 4022 : [Babble channel : auth failed](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#babble-channel--auth-failed-error-opcode-4022)  
