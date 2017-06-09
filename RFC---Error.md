@@ -9,11 +9,21 @@ Example of display of opcode
 
 ## Errors  
 
-### Command Not Found (error )  
+### Command Not Found (error opcode : 4004)  
 
 op code
-00001111 10100100 : 4004 : Command not found  
+**00001111 10100100 : 4004 : Command not found  **
 
-This error can be returned in case the action (opcode of request) send by the client (server client or player client) doesn't exist.  
+This error is returned in case the action (opcode of request) send by the client (server client or player client) doesn't exist.  
+
+
+### Command Not Found (error opcode 4001)  
+
+op code
+**00001111 10100001 : 4001 : Unauthorized action**  
+
+This error is returned when an existing action is requested by a not authentified client (creates a warning to authenticate potention threat, cheating/hacking purpose)  
+
+### 
 
 
