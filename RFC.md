@@ -46,20 +46,13 @@ OPCODE > 1000 & < 2000 : Gateway Server to Cluster
 |OP Code | Int Val | link |
 |--------|---------|------|
 00000000 01100101 | 0101 | [Handshake Fight](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
-00000100 01001101 | 1101 | 
-[Handshake + Initialization](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
-00000000 01100110 | 0102 | 
-[Attack](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
-00000100 01001110 | 1102 | 
-[Acknowledge Attack](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
-00000000 01100111 | 0103 | 
-[Use Object](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
-00000000 01100111 | 1103 | 
-[Acknowledge Object](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
-00000100 01010110 | 1110 | 
-[Server Assault](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
-00000100 01010111 | 1111 | 
-[Server Change state](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
+00000100 01001101 | 1101 |[Handshake + Initialization](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
+00000000 01100110 | 0102 |[Attack](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
+00000100 01001110 | 1102 |[Acknowledge Attack](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
+00000000 01100111 | 0103 |[Use Object](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
+00000000 01100111 | 1103 |[Acknowledge Object](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
+00000100 01010110 | 1110 |[Server Assault](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
+00000100 01010111 | 1111 | [Server Change state](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
 
 ---
 
