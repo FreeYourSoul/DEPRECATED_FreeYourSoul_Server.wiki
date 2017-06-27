@@ -58,6 +58,15 @@ OPCODE > 1000 & < 2000 : Gateway Server to Cluster
 
 **Babble (Chat) Interractions**  
 
+|OP Code | Int Val | link |
+|--------|---------|------|
+00000000 00000001 | 0301 | [SignIn](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
+00000000 00000001 | 1301 | [Reply SignIn](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
+00000001 00101101 | 0302 | [Send](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
+00000000 00001011 | 0303 | [Whisper](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
+00000001 00101101 | 1302 | [Message Sent](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
+00000001 00101011 | 0303 | [SignOut](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)  
+
 --- 
 
 **Server Error OpCodes**  
