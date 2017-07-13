@@ -30,4 +30,4 @@ Babble server is unified with the gateway one (no separation, maybe I should do 
 This uml has for purpose to make people understand how the FreeYourSoul servers works together.  
 More detail on each servers (umls) are available on the specific documentation of those modules.  
 
-![umlglobal](https://drive.google.com/open?id=0B9-bk_LIGWVDa0JrOWVhaEpMb3M)
+![umlglobal](https://lh4.googleusercontent.com/O0l8d91Lf_9pCOCrop139hg4JycHmejMwpc-iZJStvbztdd9j4_PbLEV8u_l84ISD2bJMS-wW_JZBKg=w1366-h702-rw)
