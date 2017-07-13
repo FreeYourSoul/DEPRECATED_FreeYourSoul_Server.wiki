@@ -70,17 +70,22 @@ TOKEN(string : 6 bytes)
 [Depend on the OPCODE] :
 in case of String, a 4 bytes integer (int) predate the string to determine the number of character
 
-### Handshake (Exception of the General case Message Format)
-Initialization of the connection  
+### Handshake - Login (Exception of the General case Message Format)
+Initialization of the connection with the Babble component  
 
 | Name | Description | Size | Type Size |
 | --- | --- | --- | --- |
 | OP Code | 0000 0001 | 1 | byte |
 | TOKEN | User Token | 8 | bytes |
-| SIZE_STR | User size string  | x | bytes |
-| USER_STR | User string | x | bytes |
-| SIZE_PWD | User password size | x | bytes |
-| PWD_STR | User password string | x | bytes |
+
+### Logout 
+
+Logging out from the connection with the Babble component  
+
+| Name | Description | Size | Type Size |
+| --- | --- | --- | --- |
+| OP Code | 0000 0001 | 1 | byte |
+| TOKEN | User Token | 8 | bytes |
 
 ### Send Message
 Send a message to a specific channel  or a user  
