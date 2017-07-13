@@ -76,8 +76,8 @@ Initialization of the connection
 
 ### Send Message
 Send a message to a specific channel  or a user
-| Name | Description | size | type size |
-+------+-------------+------+-----------+
+| Name | Description | size | type size |  
+|------|-------------|------|-----------|  
 * **OP Code:**  0000 0001 (1)
 * **TOKEN:**    User Token on 8 bytes  
 * **IS_WHISPER:** is it a whisper or a channel message on 1 byte 
