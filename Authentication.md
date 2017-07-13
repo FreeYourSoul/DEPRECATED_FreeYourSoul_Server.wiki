@@ -75,11 +75,12 @@ Initialization of the connection
 * **PWD_STR:**  encoded pwd string  
 
 ### Send Message
-Initialization of the connection  
+Send a message to a specific channel  or a user
 * **OP Code:**  0000 0001 (1)
 * **TOKEN:**    User Token on 8 bytes  
-* **CHANNEL_SIZE:** channel size string  
-* **CHANNEL_STR:** channel string  
+* **IS_WHISPER:** is it a whisper or a channel message on 1 byte 
+* **CHANNEL_SIZE:** channel/user size string  
+* **CHANNEL_STR:** channel/user string  
 * **SIZE_MSG:** Message size string  
 * **MSG_STR:**  Message string  
 
