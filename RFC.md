@@ -34,9 +34,12 @@ OPCODE > 4000 : Error Server
 |OP Code | Int Val | link | Sender |
 |--------|---------|------|--------|
 00000000 00000001 | 0001 | [Move](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
-00000001 00101101 | 1001 | [Acknowledge move](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
-00000000 00001011 | 0011 | [Ask Player infos](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
-00000001 00101011 | 1011 | [Get Player infos](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
+00001000 00000001 | 1001 | [Acknowledge move](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
+00000000 00010001 | 0011 | [Ask Player infos](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
+00001000 00010001 | 1011 | [Get Player infos](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
+00000000 00010010 | 0012 | [Trade Object](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
+00000000 00010011 | 0013 | [Validate Trade](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
+00010000 00010010 | 1012 | [Ack Trade Validation](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
 
 ---
 
