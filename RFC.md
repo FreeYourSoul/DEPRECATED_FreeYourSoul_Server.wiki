@@ -62,12 +62,12 @@ OPCODE > 4000 : Error Server
 
 |OP Code | Int Val | link | Sender |
 |--------|---------|------|--------|
-00000011 00000001 | 0301 | [SignIn](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake---login-exception-of-the-general-case-message-format)|Client  
+00000011 00000001 | 0301 | [SignIn](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Babble#login)|Client  
 00010011 00000001 | 1301 | [Reply SignIn](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server Gateway  
-00000011 00000010 | 0302 | [Send](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#send-message)|Client  
-00000011 00000011 | 0303 | [Whisper](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#whisper-message)|Client  
+00000011 00000010 | 0302 | [Send](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Babble#send-message)|Client  
+00000011 00000011 | 0303 | [Whisper](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Babble#whisper-message)|Client  
 00010011 00000010 | 1302 | [Message Sent](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server Gateway  
-00000011 00000100 | 0304 | [SignOut](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#logout)|Client  
+00000011 00000100 | 0304 | [SignOut](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Babble#logout)|Client  
 
 --- 
 
