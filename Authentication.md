@@ -76,7 +76,8 @@ Initialization of the connection with the Babble component
 | Name | Description | Size | Type Size |
 | --- | --- | --- | --- |
 | OP Code | 0000 0001 | 1 | byte |
-| TOKEN | User Token | 8 | bytes |
+| PSEUDO_SIZE | user size string  | x | bytes |
+| PSEUDO_STR | user string | x | bytes |
 
 ### Logout 
 
@@ -85,7 +86,8 @@ Logging out from the connection with the Babble component
 | Name | Description | Size | Type Size |
 | --- | --- | --- | --- |
 | OP Code | 0000 0001 | 1 | byte |
-| TOKEN | User Token | 8 | bytes |
+| PSEUDO_SIZE | user size string  | x | bytes |
+| PSEUDO_STR | user string | x | bytes |
 
 ### Send Message
 Send a message to a specific channel  or a user  
