@@ -21,6 +21,7 @@ So if a node of a cluster is down, at the reboot, it re-connect to the broker (s
 
 ![](https://www.planttext.com/plantuml/img/XP9BReGm38RtdC87A1T0fVEgLCrwfEuzYTM9204b3dHktmGAX2cZhl9mVjlVx-mTesLVwmm5DnO-i2QRaM75zt1Wwl6UIMIyeYDu3viBsIvzKjD9UyTaZxQfGW0zDyRNrx0jIpYYKm8EdkDxWQmQ0sMP3MKWVvjA571m5GJfxGMy2w6sbx4ZrONutCVlkj9TiADHeWoqWKMX1j4OGo8MIpLBzmMStIYYR-KOTl7iXX3u5dPBwOHuolIQvwjKdwYL7CWoITl221jb2wseJDDhabzrC2RLJQp1kwY3quooxLiI3mQC3Fyuzp2nOh8BX5QncqJzEDpKWur4E6CHz8fl47_EckvPngSpNStoZv73bTkeCtBloSZmkNy0)
 
+'''  
 @startuml  
 actor Gamer  
 entity Gateway  
@@ -48,6 +49,7 @@ Gateway -> Gateway: Save user in connection
 Gamer <-- Gateway: Gamers data  
 deactivate Gateway  
 @enduml  
+'''# 
 
 At Authentication, the DataServer generate a token that will be used for the communication.
 
@@ -68,23 +70,27 @@ in case of String, a 4 bytes integer (int) predate the string to determine the n
 
 ### Handshake (Exception of the General case Message Format)
 Initialization of the connection  
-* **OP Code:**  0000 0001 (1)
-* **SIZE_STR:** user size string  
-* **USER_STR:** user string  
-* **SIZE_STR:** encoded pwd size string  
-* **PWD_STR:**  encoded pwd string  
+
+| Name | Description | Size | Type Size |
+| --- | --- | --- | --- |
+| OP Code | 0000 0001 | 1 | byte |
+| TOKEN | User Token | 8 | bytes |
+| SIZE_STR | User size string  | x | bytes |
+| USER_STR | User string | x | bytes |
+| SIZE_PWD | User password size | x | bytes |
+| PWD_STR | User password string | x | bytes |
 
 ### Send Message
-Send a message to a specific channel  or a user
-| Name | Description | size | type size |  
-|------|-------------|------|-----------|  
-* **OP Code:**  0000 0001 (1)
-* **TOKEN:**    User Token on 8 bytes  
-* **IS_WHISPER:** is it a whisper or a channel message on 1 byte 
-* **CHANNEL_SIZE:** channel/user size string  
-* **CHANNEL_STR:** channel/user string  
-* **SIZE_MSG:** Message size string  
-* **MSG_STR:**  Message string  
+Send a message to a specific channel  or a user  
 
+| Name | Description | Size | Type Size |
+| --- | --- | --- | --- |
+| OP Code | 0000 0001 | 1 | byte |
+| TOKEN | User Token | 8 | bytes |
+| IS_WHISPER | Is it a whisper or a channel message | 1 | byte |
+| CHANNEL_SIZE | Channel/user size string  | x | bytes |
+| CHANNEL_STR | Channel/user string | x | bytes |
+| SIZE_MSG | Message size string | x | bytes |
+| MSG_STR | Message string | x | bytes |
 
 
