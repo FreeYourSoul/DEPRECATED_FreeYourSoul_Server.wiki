@@ -60,12 +60,12 @@ OPCODE > 1000 & < 2000 : Gateway Server to Cluster
 
 |OP Code | Int Val | link | Sender |
 |--------|---------|------|--------|
-00000000 00000001 | 0301 | [SignIn](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
+00000011 00000001 | 0301 | [SignIn](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake---login-exception-of-the-general-case-message-format)|Server  
 00000000 00000001 | 1301 | [Reply SignIn](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
-00000001 00101101 | 0302 | [Send](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
-00000000 00001011 | 0303 | [Whisper](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
+00000011 00000010 | 0302 | [Send](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#send-message)|Server  
+00000011 00000011 | 0303 | [Whisper](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#whisper-message)|Server  
 00000001 00101101 | 1302 | [Message Sent](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
-00000001 00101011 | 0303 | [SignOut](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
+00000011 00000100 | 0304 | [SignOut](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#logout)|Server  
 
 --- 
 
