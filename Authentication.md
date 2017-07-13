@@ -76,7 +76,7 @@ Initialization of the connection with the Babble component
 | Name | Description | Size | Type Size |
 | --- | --- | --- | --- |
 | OP Code | 0000 0001 | 1 | byte |
-| PSEUDO_SIZE | user size string  | x | bytes |
+| PSEUDO_SIZE | user size string  | 1 | byte |
 | PSEUDO_STR | user string | x | bytes |
 
 ### Logout 
@@ -86,7 +86,7 @@ Logging out from the connection with the Babble component
 | Name | Description | Size | Type Size |
 | --- | --- | --- | --- |
 | OP Code | 0000 0001 | 1 | byte |
-| PSEUDO_SIZE | user size string  | x | bytes |
+| PSEUDO_SIZE | user size string  | 1 | byte |
 | PSEUDO_STR | user string | x | bytes |
 
 ### Send Message
@@ -97,9 +97,9 @@ Send a message to a specific channel  or a user
 | OP Code | 0000 0001 | 1 | byte |
 | TOKEN | User Token | 8 | bytes |
 | IS_WHISPER | Is it a whisper or a channel message | 1 | byte |
-| CHANNEL_SIZE | Channel/user size string  | x | bytes |
+| CHANNEL_SIZE | Channel/user size string  | 1 | byte |
 | CHANNEL_STR | Channel/user string | x | bytes |
-| SIZE_MSG | Message size string | x | bytes |
+| SIZE_MSG | Message size string | 1 | byte |
 | MSG_STR | Message string | x | bytes |
 
 
