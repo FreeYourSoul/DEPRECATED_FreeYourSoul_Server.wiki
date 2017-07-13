@@ -74,5 +74,14 @@ Initialization of the connection
 * **SIZE_STR:** encoded pwd size string  
 * **PWD_STR:**  encoded pwd string  
 
+### Send Message
+Initialization of the connection  
+* **OP Code:**  0000 0001 (1)
+* **TOKEN:**    User Token on 8 bytes  
+* **CHANNEL_SIZE:** channel size string  
+* **CHANNEL_STR:** channel string  
+* **SIZE_MSG:** Message size string  
+* **MSG_STR:**  Message string  
+
 
 
