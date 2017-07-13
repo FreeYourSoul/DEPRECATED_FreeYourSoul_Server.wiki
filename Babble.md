@@ -1,5 +1,8 @@
 ## What is Babble ?
 
+Babble is the chat module of FyS MMO. It is currently incorporate as a thread in the gateway (maybe it should be separated in another server).
+
+
 ## Babble RFC (FySP)
 
 ### Login
