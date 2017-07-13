@@ -45,14 +45,14 @@ OPCODE > 1000 & < 2000 : Gateway Server to Cluster
   
 |OP Code | Int Val | link | Sender |
 |--------|---------|------|--------|
-00000000 01100101 | 0101 | [Handshake Fight](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Client  
-00000100 01001101 | 1101 |[Handshake + Initialization](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
-00000000 01100110 | 0102 |[Attack](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
-00000100 01001110 | 1102 |[Acknowledge Attack](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
-00000000 01100111 | 0103 |[Use Object](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
-00000000 01100111 | 1103 |[Acknowledge Object](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
-00000100 01010110 | 1110 |[Server Assault](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
-00000100 01010111 | 1111 | [Server Change state](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
+00000000 00000001 | 0101 | [Handshake Fight](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Client  
+00010001 00000001 | 1101 |[Handshake + Initialization](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
+00000001 00000010 | 0102 |[Attack](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Client  
+00010001 00000010 | 1102 |[Acknowledge Attack](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
+00000001 00000011 | 0103 |[Use Object](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Client  
+00010001 00000011 | 1103 |[Acknowledge Object](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
+00010001 00010000 | 1110 |[Server Assault](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
+00010001 00010001 | 1111 | [Server Change state](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
 
 ---
 
@@ -60,12 +60,12 @@ OPCODE > 1000 & < 2000 : Gateway Server to Cluster
 
 |OP Code | Int Val | link | Sender |
 |--------|---------|------|--------|
-00000011 00000001 | 0301 | [SignIn](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake---login-exception-of-the-general-case-message-format)|Server  
-00000000 00000001 | 1301 | [Reply SignIn](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
-00000011 00000010 | 0302 | [Send](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#send-message)|Server  
-00000011 00000011 | 0303 | [Whisper](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#whisper-message)|Server  
-00000001 00101101 | 1302 | [Message Sent](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
-00000011 00000100 | 0304 | [SignOut](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#logout)|Server  
+00000011 00000001 | 0301 | [SignIn](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake---login-exception-of-the-general-case-message-format)|Client  
+00010011 00000001 | 1301 | [Reply SignIn](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
+00000011 00000010 | 0302 | [Send](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#send-message)|Client  
+00000011 00000011 | 0303 | [Whisper](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#whisper-message)|Client  
+00010011 00000010 | 1302 | [Message Sent](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#handshake-exception-of-the-general-case-message-format)|Server  
+00000011 00000100 | 0304 | [SignOut](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#logout)|Client  
 
 --- 
 
@@ -73,10 +73,10 @@ OPCODE > 1000 & < 2000 : Gateway Server to Cluster
   
 |OP Code | Int Val | link | Sender |
 |--------|---------|------|--------|
-00001111 10100100 | 4004 | [Command not found](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#command-not-found-error-opcode--4004)|Server  
-00001111 10100001 | 4001 | [Unauthorized action](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#command-not-found-error-opcode-4001)|Server  
-00001111 10100011 | 4003 | [Action refused](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#action-refused-error-opcode-4003)|Server  
-00001111 10101010 | 4010 | [Game server unavailable](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#game-server-unavailable-error-opcode-4010)|Server  
-00001111 10101011 | 4011 | [Fight server unavailable](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#fight-server-unavailable-error-opcode-4011)|Server  
-00001111 10110101 | 4021 | [Babble channel unknown](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#babble-channel-unknown-error-opcode-4021)|Server  
-00001111 10110010 | 4022 | [Babble channel : auth failed](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#babble-channel--auth-failed-error-opcode-4022)|Server  
+01000000 00000100 | 4004 | [Command not found](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#command-not-found-error-opcode--4004)|Server  
+01000000 00000001 | 4001 | [Unauthorized action](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#command-not-found-error-opcode-4001)|Server  
+01000000 00000011 | 4003 | [Action refused](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#action-refused-error-opcode-4003)|Server  
+01000000 00001000 | 4010 | [Game server unavailable](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#game-server-unavailable-error-opcode-4010)|Server  
+01000000 00001001 | 4011 | [Fight server unavailable](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#fight-server-unavailable-error-opcode-4011)|Server  
+01000000 00010001 | 4021 | [Babble channel unknown](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#babble-channel-unknown-error-opcode-4021)|Server  
+01000000 00010010 | 4022 | [Babble channel : auth failed](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#babble-channel--auth-failed-error-opcode-4022)|Server  
