@@ -1,7 +1,5 @@
 # FyS Protocol(FySP) doc 
 
-## op code (bin)  : int value : meaning 
-
 The Op Code is on 2 bytes :  
 Example of display of opcode  
 
