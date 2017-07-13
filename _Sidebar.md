@@ -9,8 +9,9 @@ b. [RFC : FySP](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authent
 5. [Babble](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Babble)  
 a. [RFC : FySP](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Babble#babble-rfc-fysp)  
 6. [Database Server]()
+7. [FyS Probe Analitics Server (FPAS)]()
 
 Annexe:  
 [RFC QuickLinks : FySP](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC)  
 [Client](https://github.com/FreeYourSoul/FreeSouls_Client/wiki/FreeYourSoul-Client)   
-[FySProbeServer]()  
+  
