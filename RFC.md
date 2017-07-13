@@ -71,17 +71,17 @@ OPCODE > 4000 : Error Server
 
 --- 
 
-**Gateway Server <-> Database Server **  
+**Gateway Server <-> Database Server**  
   
 |OP Code | Int Val | link | Sender |
 |--------|---------|------|--------|
 00000000 00000000 | 2000 | [Command not found](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#command-not-found-error-opcode--4004)|Server  
-00000000 00000000 | 2000 | [Unauthorized action](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#command-not-found-error-opcode-4001)|Server  
-00000000 00000000 | 2000 | [Action refused](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#action-refused-error-opcode-4003)|Server  
-00000000 00000000 | 2000 | [Game server unavailable](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#game-server-unavailable-error-opcode-4010)|Server  
-00000000 00000000 | 2000 | [Fight server unavailable](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#fight-server-unavailable-error-opcode-4011)|Server  
-00000000 00000000 | 2000 | [Babble channel unknown](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#babble-channel-unknown-error-opcode-4021)|Server  
-00000000 00000000 | 2000 | [Babble channel : auth failed](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#babble-channel--auth-failed-error-opcode-4022)|Server  
+00000000 00000000 | 2000 | [-](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#command-not-found-error-opcode-4001)|Server  
+00000000 00000000 | 2000 | [v](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#action-refused-error-opcode-4003)|Server  
+00000000 00000000 | 2000 | [-](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#game-server-unavailable-error-opcode-4010)|Server  
+00000000 00000000 | 2000 | [-](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#fight-server-unavailable-error-opcode-4011)|Server  
+00000000 00000000 | 2000 | [-](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#babble-channel-unknown-error-opcode-4021)|Server  
+00000000 00000000 | 2000 | [-](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC---Error#babble-channel--auth-failed-error-opcode-4022)|Server  
 
 --- 
 
