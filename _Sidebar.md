@@ -10,5 +10,5 @@ b. [RFC : FySP](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authent
 
 Annexe:  
 [RFC QuickLinks : FySP](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC)  
-[Client](https://github.com/FreeYourSoul/FreeSouls_Client/wiki/FreeYourSoul-Client)
+[Client](https://github.com/FreeYourSoul/FreeSouls_Client/wiki/FreeYourSoul-Client)   
 [FySProbeServer]()  
