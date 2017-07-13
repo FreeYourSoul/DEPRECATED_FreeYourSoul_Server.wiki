@@ -1,7 +1,5 @@
 # Authentication Documentation
 
- :octocat: :octocat:
-
 ## Introduction
 The Authentication channel of the Gateway is used by two sort of client,
 * **Gamers :** client that play the game and interact with the server in order to try to have fun
@@ -23,7 +21,6 @@ So if a node of a cluster is down, at the reboot, it re-connect to the broker (s
 
 ![](https://www.planttext.com/plantuml/img/XP9BReGm38RtdC87A1T0fVEgLCrwfEuzYTM9204b3dHktmGAX2cZhl9mVjlVx-mTesLVwmm5DnO-i2QRaM75zt1Wwl6UIMIyeYDu3viBsIvzKjD9UyTaZxQfGW0zDyRNrx0jIpYYKm8EdkDxWQmQ0sMP3MKWVvjA571m5GJfxGMy2w6sbx4ZrONutCVlkj9TiADHeWoqWKMX1j4OGo8MIpLBzmMStIYYR-KOTl7iXX3u5dPBwOHuolIQvwjKdwYL7CWoITl221jb2wseJDDhabzrC2RLJQp1kwY3quooxLiI3mQC3Fyuzp2nOh8BX5QncqJzEDpKWur4E6CHz8fl47_EckvPngSpNStoZv73bTkeCtBloSZmkNy0)
 
-'''  
 @startuml  
 actor Gamer  
 entity Gateway  
@@ -51,7 +48,6 @@ Gateway -> Gateway: Save user in connection
 Gamer <-- Gateway: Gamers data  
 deactivate Gateway  
 @enduml  
-'''# 
 
 At Authentication, the DataServer generate a token that will be used for the communication.
 
@@ -69,6 +65,14 @@ OPCODE(short : 2 bytes)
 TOKEN(string : 6 bytes)
 [Depend on the OPCODE] :
 in case of String, a 4 bytes integer (int) predate the string to determine the number of character
+
+### Handshake (Exception of the General case Message Format)
+Initialization of the connection  
+* **OP Code:**  0000 0001 (1)
+* **SIZE_STR:** user size string  
+* **USER_STR:** user string  
+* **SIZE_STR:** encoded pwd size string  
+* **PWD_STR:**  encoded pwd string  
 
 
 
