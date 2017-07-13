@@ -2,7 +2,7 @@
 
 ## Babble RFC (FySP)
 
-### Login (Exception of the General case Message Format)
+### Login
 Initialization of the connection with the Babble component  
 
 | Name | Description | Size | Type Size |
