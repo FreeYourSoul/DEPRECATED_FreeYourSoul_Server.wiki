@@ -18,7 +18,7 @@ OPCODE > 4000 : Error Server
 
 ---
 
-**Authentication**      
+**Authentication [Gateway RFC]**      
   
 |OP Code | Int Val | link | Sender |
 |--------|---------|------|--------|
