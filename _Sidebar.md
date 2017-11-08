@@ -2,7 +2,7 @@
 1. [FySGateway](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/FySGateway)  
 a. [Global UML](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/FySGateway#uml-freeyoursoul-environement)  
 2. [Authentication](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication)  
-a. [UML explicatif](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#gamer-authentication)  
+a. [Sequence Diagram](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Authentication#gamer-authentication)  
 3. [Cluster Server : Game]()
 4. [Cluster Server : Fight]()
 5. [Babble](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/Babble)  
