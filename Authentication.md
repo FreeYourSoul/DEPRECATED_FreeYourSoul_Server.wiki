@@ -27,6 +27,8 @@ At Authentication, the DataServer generate a token that will be used for the com
 
 ### Server authentication
 
+[PlantUML Link](https://github.com/FreeYourSoul/FreeYourSoul_Server/blob/master/Utils/resource/ServerAuthentication.puml)
+
 ![](https://www.planttext.com/plantuml/img/VP71JiD034Jl-OevWaH-e6gWbK1Lpo3kxgvBhQPEjEkavEz9IfPkaU1cUPzdFDvLD0hMdUg2rSG6l7mQ1wNwbKFF8NKtP7oceV1ajAF8U1wB6Q7E6krEkx6iAcnLJAXE4rXtDcauCcaKLLNS6g1yJEW2wtZ4g7PuW0qjns-WFNlSxPi0Ep1YoqxsuZ0_JjnzGSwa7qL-rapckVWsOhPqf72DAZl3KyvUGo7dfvMk7bdoDBeiowozm3lLuY-12y__3Tw4zpuPYYBmXqJx0zsmSfWatveZw--BBikCb9vX5ohR99rfnUh7h_y2)
 
 Different Servers (game server, fight server..) are connected to the Gateway, the gateway forwards gamer's messages to them afterwards.  
