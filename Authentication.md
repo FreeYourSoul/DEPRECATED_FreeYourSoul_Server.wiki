@@ -19,6 +19,9 @@ A Gamer authenticate on the Gateway, which select a Game server on which the gam
 
 **For WorldServers** : Each server that connect on the Gateway give a positionId that will be used to know where the player is in the mmo world. (Making multiple gateway sharing some world server would be possible)  
 
+An example below explain how a world of 6000x12000 tiles could be managed by 9 differents servers connected to the Gateway.  
+In order to limit the lag during a transition, the instance of the player moving from one server to another should stay alive for some time (in order to not have to repopulate the data)  
+
 ![](https://raw.githubusercontent.com/FreeYourSoul/FreeYourSoul_Server/master/Utils/resource/WorldServer_PositionID.png)
 
 **For ArenaServer (FightServer)** : This server works as a classic cluster, the gateway take the role of load balancer and select the less jammed one.  
