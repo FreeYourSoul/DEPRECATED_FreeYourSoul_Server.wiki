@@ -7,13 +7,21 @@ The Authentication channel of the Gateway is used by two sort of client,
 
 * **Servers :** Internals servers (Database server + Games Broker servers)
 
-Servers are registering themselves to the gateway, which acknowledge them in order to forward them to the gamers.
+Servers are registering themselves to the gateway, which acknowledge them (and notify other server of a new connected server) in order to forward them to the gamers.
 
 The gateway ping the server on which it wants to forward a client, so if a node of a cluster is down, it remove it from its server register.
 
-A Gamer authenticate on the Gateway, which select a Game server on which the gamer will connect. It forward to him the IP /port address of the game server, and a token that will be used on the Game Server as authentication token. 
+A Gamer authenticate on the Gateway, which select a Game server on which the gamer will connect. It forward to him the IP /port address of the game server, and a token that will be used on the Game Server as authentication token.
  
 ***
+
+## Gateway > Server Selection 
+
+**For WorldServers** : Each server that connect on the Gateway give a positionId that will be used to know where the player is in the mmo world. (Making multiple gateway sharing some world server would be possible)  
+
+![](https://raw.githubusercontent.com/FreeYourSoul/FreeYourSoul_Server/master/Utils/resource/WorldServer_PositionID.png)
+
+**For ArenaServer (FightServer)** : This server works as a classic cluster, the gateway take the role of load balancer and select the less jammed one.  
 
 ## Authentication
 
