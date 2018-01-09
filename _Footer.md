@@ -1,1 +1,1 @@
-FreeYourSoul server side of the MMORPG @2017
+FreeYourSoul server side of the MMORPG @2017-2018
