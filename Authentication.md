@@ -29,7 +29,7 @@ At Authentication, the DataServer generate a token that will be used for the com
 
 [PlantUML Link](https://github.com/FreeYourSoul/FreeYourSoul_Server/blob/master/Utils/resource/ServerAuthentication.puml)
 
-![](https://www.planttext.com/plantuml/img/VP71JiD034Jl-OevWaH-e6gWbK1Lpo3kxgvBhQPEjEkavEz9IfPkaU1cUPzdFDvLD0hMdUg2rSG6l7mQ1wNwbKFF8NKtP7oceV1ajAF8U1wB6Q7E6krEkx6iAcnLJAXE4rXtDcauCcaKLLNS6g1yJEW2wtZ4g7PuW0qjns-WFNlSxPi0Ep1YoqxsuZ0_JjnzGSwa7qL-rapckVWsOhPqf72DAZl3KyvUGo7dfvMk7bdoDBeiowozm3lLuY-12y__3Tw4zpuPYYBmXqJx0zsmSfWatveZw--BBikCb9vX5ohR99rfnUh7h_y2)
+![](http://www.plantuml.com/plantuml/png/RLD1RiCW4BppYZqwKgtShRXDr5HHpwrw9x1kK0XOi2Jrxmk9QN3ga_5wTcPd5gyzSKVXf1aQKZJ0sm-XCrn_e3kZozKT9xpmWGchDGfIrdYu8Voh3ZwsCCc9xxb7sCR3sCq3MHDE-tXisx41De4Ig-291jgMJIMXVivo3Mpy4IB9uGbewD7V0Fr5GjLP1tH0y3qArIa1uyU4Mp0UPpn7ah_1n-U4_3rx0C4D26jCj0Ol9VRk1Kfy6kckKHZEhQkwg3RmnRMILxzCubpVGmIhkhwFMQaEEgvqSBX8uHsAz58TvQoxZPHvN6N0uRUwhgc0JXVOWB6akW4CNdAObUgNlNMq97j4KyJwiFlfwnntrY_OPwVUeK6N53wJOfdMW-I_n0hdamlcWn3eVJLQA1ZptM1hD3B-0hy0)
 
 Different Servers (game server, fight server..) are connected to the Gateway, the gateway forwards gamer's messages to them afterwards.  
 Servers send information to the gateway, in a specific channel (called the forward channel) to inform player.
