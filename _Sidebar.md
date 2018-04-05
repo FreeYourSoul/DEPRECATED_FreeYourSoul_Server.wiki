@@ -12,5 +12,5 @@ a. [Sequence Diagram](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/A
 Annexe:  
 [Protocol QuickLinks : FySP](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC)  
 [Client](https://github.com/FreeYourSoul/FreeSouls_Client/wiki/FreeYourSoul-Client)   
-[FySBus](https://github.com/FreeYourSoul/FreeYourSoul_MQ/blob/master/README.md)   
+[FySMQ](https://github.com/FreeYourSoul/FreeYourSoul_MQ/blob/master/README.md)   
   
