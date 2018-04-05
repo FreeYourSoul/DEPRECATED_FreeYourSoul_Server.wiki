@@ -5,13 +5,13 @@ The Authentication channel of the Gateway is used by two sort of client,
 * **Gamers :** client that play the game and interact with the server in order to try to have fun
 ***
 
-* **Servers :** Internals servers (Database server + Games Broker servers)
+* **Servers :** Internals servers (Database server + World servers)
 
 Servers are registering themselves to the gateway, which acknowledge them (and notify other server of a new connected server) in order to forward them to the gamers.
 
 The gateway ping the server on which it wants to forward a client, so if a node of a cluster is down, it remove it from its server register.
 
-A Gamer authenticate on the Gateway, which select a Game server on which the gamer will connect. It forward to him the IP /port address of the game server, and a token that will be used on the Game Server as authentication token.
+A Gamer authenticate on the Gateway, which select a Game server on which the gamer will connect (selection based on the spawning position of the player). It forward to him the IP /port address of the game server, and a token that will be used on the Game Server as authentication token.
  
 ***
 
