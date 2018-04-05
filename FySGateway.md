@@ -4,7 +4,7 @@
 This repository contains the FyS Gateway code.
 It's the entry point of any clients trying to communicate with the game,
 
-### A message sent by a player can take different possible channel in the [BUS](https://github.com/FreeYourSoul/FreeYourSoul_MQ), 
+### A message sent by a player can take different possible channel in the [BUS](https://github.com/FreeYourSoul/FreeYourSoul_MQ/blob/master/README.md), 
 each of those channels are managed by their own lock-free queue (see [FySMQ](https://github.com/FreeYourSoul/FreeYourSoul_MQ/wiki/FysMQ)) and their own threads. Which means, each of those channel doesn't share data about the game state to avoid data race: [FySP protocol](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC)  
 ***
 * **Authentication Channel :** Used by the player to authenticate, if the player isn't properly authenticated he cannot use another channel
