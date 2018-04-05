@@ -32,7 +32,7 @@ Authentication can also be called registering in case of a server connecting to 
 
 ### Gamer authentication
 
-[PlantUML](https://github.com/FreeYourSoul/FreeYourSoul_Server/blob/master/Utils/resource/Authentication.puml)
+[PlantUML link](https://github.com/FreeYourSoul/FreeYourSoul_Server/blob/master/Utils/resource/Authentication.puml)
 
 ![](https://www.planttext.com/plantuml/img/hLFBRi8m4BpdA_RMIr7lgE7HLaASgRWlyG8MYHtPwwJyVTS9UG25Ks-sTtOyCrulFAFZKEG9PcmThB0Wbv1XpMVPCDLuJXGoxj0JVCbYGwuQGmhwp8DdSX_EdgI0WQq9nKwMQGfherbZtb71Cd3ip92rDP2cINCXJ6OTOWfBVm8XERv2y58gQnMrwKhglQAEJle6JJ25jM-Rw4TxXddS-xOMIfWFF2CZ7TNxP38wdi8MSwqQcOcYPurZxIiov2BkMx8mrv2Re0IiAu93zF_YGPTltFIClDv6UtVoW7Y3LTlk03rWZPf9GMQDeQmnz82eUu3iP6oTaphGs7e_3VHKufNZpgMuAwrZ0Bjl75zU9Kv8XC5dh-rc9kwyNP1GQpxsjBFuwi17YLDkCz0asNYNEO9_otLBJk_FmrErEkFW_0768SLMRFn5pyDRa57o5Ny1)
 
