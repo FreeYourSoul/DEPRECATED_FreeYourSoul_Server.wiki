@@ -10,7 +10,7 @@ a. [Sequence Diagram](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/A
 7. [FyS Probe Analytics (FPA)]()
 
 Annexe:  
-[Protocol QuickLinks : FySP](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/RFC)  
+[Protocol QuickLinks : FySP](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/ProtoMessage-Protocol)  
 [Client](https://github.com/FreeYourSoul/FreeSouls_Client/wiki/FreeYourSoul-Client)   
 [FySMQ](https://github.com/FreeYourSoul/FreeYourSoul_MQ/blob/master/README.md)   
   
