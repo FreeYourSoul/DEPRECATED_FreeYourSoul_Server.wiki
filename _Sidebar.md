@@ -13,5 +13,5 @@ a. [Server Switching](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/G
 Annexe:  
 [Protocol QuickLinks : FySP](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/ProtoMessage-Protocol)  
 [Client](https://github.com/FreeYourSoul/FreeSouls_Client/wiki/FreeYourSoul-Client)   
-[FySMQ](https://github.com/FreeYourSoul/FreeYourSoul_MQ/blob/master/README.md)   
+[FySMQ](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/FySMQ)   
   
