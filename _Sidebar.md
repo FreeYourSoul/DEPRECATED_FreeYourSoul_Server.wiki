@@ -1,4 +1,4 @@
-#FyS MMO
+# FyS MMO  
 0. [Installation](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/FySGateway)  
 1. [FySGateway](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/FySGateway)  
 a. [Global UML](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/FySGateway#uml-freeyoursoul-environement)  
@@ -11,7 +11,7 @@ a. [Server Switching](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/G
 6. [Database Server]()
 7. [FyS Probe Analytics (FPA)]()
 
-#Annexe:  
+# Annexe:  
 [Protocol QuickLinks : FySP](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/ProtoMessage-Protocol)  
 [Client](https://github.com/FreeYourSoul/FreeSouls_Client/wiki/FreeYourSoul-Client)   
 [FySMQ](https://github.com/FreeYourSoul/FreeYourSoul_Server/wiki/FySMQ)   
